@@ -1,4 +1,4 @@
-# Antoine Wodniack – Portfolio (Open Source Edition)
+# Charanjeet kengua  – Portfolio (Open Source Edition)
 
 Welcome to the public source of my personal portfolio – [wodniack.dev](https://wodniack.dev), built with [Astro](https://astro.build).
 
